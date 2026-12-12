@@ -1,0 +1,5 @@
+streamlit>=1.38
+openai>=1.50
+pypdf>=4.0
+Pillow>=10.0
+fpdf2>=2.7
